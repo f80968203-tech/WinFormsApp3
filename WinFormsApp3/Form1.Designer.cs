@@ -30,6 +30,7 @@
         {
             LABEL1 = new Label();
             textBox1 = new TextBox();
+            label2 = new Label();
             SuspendLayout();
             // 
             // LABEL1
@@ -48,11 +49,21 @@
             textBox1.Size = new Size(125, 27);
             textBox1.TabIndex = 1;
             // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(145, 158);
+            label2.Name = "label2";
+            label2.Size = new Size(118, 20);
+            label2.TabIndex = 2;
+            label2.Text = "memeber name ";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(824, 450);
+            Controls.Add(label2);
             Controls.Add(textBox1);
             Controls.Add(LABEL1);
             Name = "Form1";
@@ -66,5 +77,6 @@
 
         private Label LABEL1;
         private TextBox textBox1;
+        private Label label2;
     }
 }

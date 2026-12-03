@@ -28,35 +28,33 @@
         /// </summary>
         private void InitializeComponent()
         {
-            label1 = new Label();
-            label2 = new Label();
+            LABEL1 = new Label();
+            textBox1 = new TextBox();
             SuspendLayout();
             // 
-            // label1
+            // LABEL1
             // 
-            label1.AutoSize = true;
-            label1.Location = new Point(0, 0);
-            label1.Name = "label1";
-            label1.Size = new Size(50, 20);
-            label1.TabIndex = 0;
-            label1.Text = "label1";
+            LABEL1.AutoSize = true;
+            LABEL1.Location = new Point(128, 106);
+            LABEL1.Name = "LABEL1";
+            LABEL1.Size = new Size(53, 20);
+            LABEL1.TabIndex = 0;
+            LABEL1.Text = "user id";
             // 
-            // label2
+            // textBox1
             // 
-            label2.AutoSize = true;
-            label2.Location = new Point(376, 81);
-            label2.Name = "label2";
-            label2.Size = new Size(50, 20);
-            label2.TabIndex = 1;
-            label2.Text = "label2";
+            textBox1.Location = new Point(218, 103);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(125, 27);
+            textBox1.TabIndex = 1;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(label2);
-            Controls.Add(label1);
+            Controls.Add(textBox1);
+            Controls.Add(LABEL1);
             Name = "Form1";
             Text = "Form1";
             Load += Form1_Load;
@@ -66,7 +64,7 @@
 
         #endregion
 
-        private Label label1;
-        private Label label2;
+        private Label LABEL1;
+        private TextBox textBox1;
     }
 }
